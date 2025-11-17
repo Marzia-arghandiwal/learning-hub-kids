@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Hub for Kids - Learn Qur'an with Joy!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Learning Hub For Kids🌙</h1>
+    <p>Learn the Qur'an with Joy and Smiles!</p>
+  </header>
+
+  <nav>
+    <a href="#courses">Courses</a>
+    <a href="#team">Our Teachers</a>
+    <a href="#practice">Practice Questions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>"Let's Learn Qur'an Together with Love 💚"</h1>
+  </section>
+
+  <section class="section" id="courses">
+    <h2>Fun Qur'an Courses for Kids</h2>
+    <div class="courses">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Qur'an+Recitation">
+        <h3>Qur'an Recitation</h3>
+        <p>Learn to read the Qur'an beautifully, one letter at a time — with fun games and stories!</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Short+Surahs">
+        <h3>Short Surahs</h3>
+        <p>Memorize easy and short Surahs with songs, stories, and colorful flashcards.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Islamic+Manners">
+        <h3>Good Manners in Islam</h3>
+        <p>Learn the Sunnah of kindness, honesty, and respect — just like our beloved Prophet ﷺ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="team">
+    <h2>Our Loving Teachers</h2>
+    <div class="team">
+      <div class="card">
+        <img src="https://via.placeholder.com/200?text=Teacher+Aisha">
+        <h3>Teacher Aisha</h3>
+        <p>Teaches Qur'an Recitation with fun stories and smiles!</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200?text=Teacher+Omar">
+        <h3>Teacher Omar</h3>
+        <p>Helps kids memorize Surahs with games and easy techniques.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200?text=Teacher+Fatima">
+        <h3>Teacher Fatima</h3>
+        <p>Teaches Islamic manners and stories from the Prophet's life.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Questions -->
+  <section class="section" id="practice">
+    <h2>AI Practice Questions</h2>
+
+    <div class="practice-intro">
+      <p>Test your knowledge with AI-powered practice questions!</p>
+      <button id="generateQuestions" class="generate-btn">Generate AI Questions</button>
+    </div>
+
+    <div id="questionsSection" class="hidden">
+      <div class="question-card">
+        <div class="question-header">
+          <span class="question-number">Question 1 of 5</span>
+          <span class="question-category">Category</span>
+        </div>
+
+        <div class="question-text">Question text appears here</div>
+
+        <div class="options-container"></div>
+
+        <div class="feedback correct">Correct!</div>
+        <div class="feedback incorrect">Incorrect!</div>
+      </div>
+
+      <div class="navigation-buttons">
+        <button id="prevBtn" class="nav-btn">Previous</button>
+        <button id="nextBtn" class="nav-btn">Next Question</button>
+        <button id="submitBtn" class="nav-btn">Submit Answer</button>
+      </div>
+
+      <div id="scoreContainer" class="score-container hidden">
+        <h3>Your Score</h3>
+        <div class="score-value"></div>
+        <button id="tryAgainBtn" class="generate-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Learning Hub For Kids🌙. All rights reserved.</p>
+    <p>"The best among you are those who learn the Qur'an and teach it." — Prophet Muhammad ﷺ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
